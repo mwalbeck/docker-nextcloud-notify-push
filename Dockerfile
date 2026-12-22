@@ -1,7 +1,7 @@
 FROM rust:1.100.1-trixie@sha256:df62ac7989cb1de3fe91497ed50fdb5148534baafcb75bdabef0a5f7b965f7a2 AS build
 
 # renovate: datasource=github-tags depName=nextcloud/notify_push versioning=semver
-ENV NOTIFY_PUSH_VERSION=v1.4.2
+ENV NOTIFY_PUSH_VERSION=v1.5.1
 
 WORKDIR /notify_push
 
